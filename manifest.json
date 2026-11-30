@@ -1,0 +1,9 @@
+{
+  "id": "sequence",
+  "name": "Sequence",
+  "version": "2.1.0",
+  "minAppVersion": "1.5.0",
+  "description": "Render offline sequence diagrams in Markdown with zoom, fullscreen, image export, and a live editor.",
+  "author": "Sequence contributors",
+  "isDesktopOnly": false
+}
